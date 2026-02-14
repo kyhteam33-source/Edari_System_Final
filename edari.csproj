@@ -1,0 +1,1395 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30428</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{28F0023B-3B4C-4E84-9A49-30D6316B3084}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>WindowsFormsApplication1</RootNamespace>
+    <AssemblyName>EDARI.NET</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ManifestCertificateThumbprint>8A091190AB2614768D85728CE2E5108F71AAFA48</ManifestCertificateThumbprint>
+    <ManifestKeyFile>edari_TemporaryKey.pfx</ManifestKeyFile>
+    <GenerateManifests>false</GenerateManifests>
+    <SignManifests>true</SignManifests>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <StartupObject>WindowsFormsApplication1.Program</StartupObject>
+    <ApplicationIcon>abiword-2.ico</ApplicationIcon>
+    <TargetZone>LocalIntranet</TargetZone>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <PublishUrl>c:\edari.net\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <UpdateUrl>http://localhost/EDARI.NET/</UpdateUrl>
+    <TargetCulture>ar</TargetCulture>
+    <ProductName>الإداري دوت نت</ProductName>
+    <PublisherName>edari.net</PublisherName>
+    <ApplicationRevision>55</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>default</LangVersion>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>default</LangVersion>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="DevComponents.DotNetBar2, Version=7.3.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\DotNetBar for Windows Forms\Crack\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=11.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Microsoft.VisualBasic.Compatibility" />
+    <Reference Include="msmdvbanet, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="PresentationCore">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="PresentationFramework">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.SqlServerCe, Version=3.5.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\WINXP\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsFormsIntegration">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutBox1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AboutBox1.Designer.cs">
+      <DependentUpon>AboutBox1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dataDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dataDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form113.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form113.Designer.cs">
+      <DependentUpon>Form113.cs</DependentUpon>
+    </Compile>
+    <Compile Include="رسالة إدراج سند  قيد.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="رسالة إدراج سند  قيد.Designer.cs">
+      <DependentUpon>رسالة إدراج سند  قيد.cs</DependentUpon>
+    </Compile>
+    <Compile Include="رسالة عرض المعلومات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="رسالة عرض المعلومات.Designer.cs">
+      <DependentUpon>رسالة عرض المعلومات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حركة مادة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حركة مادة.Designer.cs">
+      <DependentUpon>حركة مادة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="الأرباح والخسائر.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="الأرباح والخسائر.Designer.cs">
+      <DependentUpon>الأرباح والخسائر.cs</DependentUpon>
+    </Compile>
+    <Compile Include="المتاجرة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="المتاجرة.Designer.cs">
+      <DependentUpon>المتاجرة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="التشغيل.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="التشغيل.Designer.cs">
+      <DependentUpon>التشغيل.cs</DependentUpon>
+    </Compile>
+    <Compile Include="إظهار التشغيل.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="إظهار التشغيل.Designer.cs">
+      <DependentUpon>إظهار التشغيل.cs</DependentUpon>
+    </Compile>
+    <Compile Include="إخراج.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="إخراج.Designer.cs">
+      <DependentUpon>إخراج.cs</DependentUpon>
+    </Compile>
+    <Compile Include="إدخال.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="إدخال.Designer.cs">
+      <DependentUpon>إدخال.cs</DependentUpon>
+    </Compile>
+    <Compile Include="مشتريات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="مشتريات.Designer.cs">
+      <DependentUpon>مشتريات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حسابات الفاتورة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حسابات الفاتورة.Designer.cs">
+      <DependentUpon>حسابات الفاتورة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="الميزانية.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="الميزانية.Designer.cs">
+      <DependentUpon>الميزانية.cs</DependentUpon>
+    </Compile>
+    <Compile Include="إظهار الارباح والخسائر.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="إظهار الارباح والخسائر.Designer.cs">
+      <DependentUpon>إظهار الارباح والخسائر.cs</DependentUpon>
+    </Compile>
+    <Compile Include="إظهار المتاجرة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="إظهار المتاجرة.Designer.cs">
+      <DependentUpon>إظهار المتاجرة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="إظهار الميزانية .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="إظهار الميزانية .Designer.cs">
+      <DependentUpon>إظهار الميزانية .cs</DependentUpon>
+    </Compile>
+    <Compile Include="معاينة أجندة2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="معاينة أجندة2.Designer.cs">
+      <DependentUpon>معاينة أجندة2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="معاينة اجندة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="معاينة اجندة.Designer.cs">
+      <DependentUpon>معاينة اجندة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="شريط المعالجة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="شريط المعالجة.Designer.cs">
+      <DependentUpon>شريط المعالجة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف سند قيد.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف سند قيد.Designer.cs">
+      <DependentUpon>حذف سند قيد.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف سند قبض.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف سند قبض.Designer.cs">
+      <DependentUpon>حذف سند قبض.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف مرد مبيعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف مرد مبيعات.Designer.cs">
+      <DependentUpon>حذف مرد مبيعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل سند قيد.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل سند قيد.Designer.cs">
+      <DependentUpon>تعديل سند قيد.cs</DependentUpon>
+    </Compile>
+    <Compile Include="رسالة القيد فارغ.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="رسالة القيد فارغ.Designer.cs">
+      <DependentUpon>رسالة القيد فارغ.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بحث مستودع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بحث مستودع.Designer.cs">
+      <DependentUpon>بحث مستودع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف بطاقة حساب.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف بطاقة حساب.Designer.cs">
+      <DependentUpon>حذف بطاقة حساب.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف قيد افتتاحي.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف قيد افتتاحي.Designer.cs">
+      <DependentUpon>حذف قيد افتتاحي.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف مبيعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف مبيعات.Designer.cs">
+      <DependentUpon>حذف مبيعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف مرد مشتريات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف مرد مشتريات.Designer.cs">
+      <DependentUpon>حذف مرد مشتريات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف أول المدة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف أول المدة.Designer.cs">
+      <DependentUpon>حذف أول المدة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف بطاقة مستودع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف بطاقة مستودع.Designer.cs">
+      <DependentUpon>حذف بطاقة مستودع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف بطاقة مادة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف بطاقة مادة.Designer.cs">
+      <DependentUpon>حذف بطاقة مادة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف مشتريات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف مشتريات.Designer.cs">
+      <DependentUpon>حذف مشتريات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف نقل.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف نقل.Designer.cs">
+      <DependentUpon>حذف نقل.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف بطاقة مجموعة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف بطاقة مجموعة.Designer.cs">
+      <DependentUpon>حذف بطاقة مجموعة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حذف سند دفع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حذف سند دفع.Designer.cs">
+      <DependentUpon>حذف سند دفع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل سند قبض.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل سند قبض.Designer.cs">
+      <DependentUpon>تعديل سند قبض.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل سند دفع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل سند دفع.Designer.cs">
+      <DependentUpon>تعديل سند دفع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل بطاقة حساب.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل بطاقة حساب.Designer.cs">
+      <DependentUpon>تعديل بطاقة حساب.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل قيد افتتاحي.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل قيد افتتاحي.Designer.cs">
+      <DependentUpon>تعديل قيد افتتاحي.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل نقل.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل نقل.Designer.cs">
+      <DependentUpon>تعديل نقل.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل مرد مشتريات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل مرد مشتريات.Designer.cs">
+      <DependentUpon>تعديل مرد مشتريات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل اول المدة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل اول المدة.Designer.cs">
+      <DependentUpon>تعديل اول المدة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل عرض سعر.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل عرض سعر.Designer.cs">
+      <DependentUpon>تعديل عرض سعر.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل مرد مبيعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل مرد مبيعات.Designer.cs">
+      <DependentUpon>تعديل مرد مبيعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل مشتريات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل مشتريات.Designer.cs">
+      <DependentUpon>تعديل مشتريات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل مبيعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل مبيعات.Designer.cs">
+      <DependentUpon>تعديل مبيعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل إدخال.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل إدخال.Designer.cs">
+      <DependentUpon>تعديل إدخال.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل إخراج.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل إخراج.Designer.cs">
+      <DependentUpon>تعديل إخراج.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج سند قيد.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج سند قيد.Designer.cs">
+      <DependentUpon>خروج سند قيد.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج عرض سعر.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج عرض سعر.Designer.cs">
+      <DependentUpon>خروج عرض سعر.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج سند قبض.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج سند قبض.Designer.cs">
+      <DependentUpon>خروج سند قبض.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج سند دفع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج سند دفع.Designer.cs">
+      <DependentUpon>خروج سند دفع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج حركة صندوق.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج حركة صندوق.Designer.cs">
+      <DependentUpon>خروج حركة صندوق.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج أول المدة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج أول المدة.Designer.cs">
+      <DependentUpon>خروج أول المدة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج قيد افتتاحي.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج قيد افتتاحي.Designer.cs">
+      <DependentUpon>خروج قيد افتتاحي.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج مبيعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج مبيعات.Designer.cs">
+      <DependentUpon>خروج مبيعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج مرد مشتريات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج مرد مشتريات.Designer.cs">
+      <DependentUpon>خروج مرد مشتريات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج بطاقة مادة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج بطاقة مادة.Designer.cs">
+      <DependentUpon>خروج بطاقة مادة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج بطاقة مجموعة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج بطاقة مجموعة.Designer.cs">
+      <DependentUpon>خروج بطاقة مجموعة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج بطاقة مستودع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج بطاقة مستودع.Designer.cs">
+      <DependentUpon>خروج بطاقة مستودع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج مشتريات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج مشتريات.Designer.cs">
+      <DependentUpon>خروج مشتريات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج بطاقة حساب.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج بطاقة حساب.Designer.cs">
+      <DependentUpon>خروج بطاقة حساب.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج مرد مبيعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج مرد مبيعات.Designer.cs">
+      <DependentUpon>خروج مرد مبيعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج نقل.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج نقل.Designer.cs">
+      <DependentUpon>خروج نقل.cs</DependentUpon>
+    </Compile>
+    <Compile Include="دليل المستودعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="دليل المستودعات.Designer.cs">
+      <DependentUpon>دليل المستودعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بحث رئيسي.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بحث رئيسي.Designer.cs">
+      <DependentUpon>بحث رئيسي.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بحث مادة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بحث مادة.Designer.cs">
+      <DependentUpon>بحث مادة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بحث مجموعة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بحث مجموعة.Designer.cs">
+      <DependentUpon>بحث مجموعة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بحث ختامي.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بحث ختامي.Designer.cs">
+      <DependentUpon>بحث ختامي.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بحث حساب.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بحث حساب.Designer.cs">
+      <DependentUpon>بحث حساب.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بطاقة مستودع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بطاقة مستودع.Designer.cs">
+      <DependentUpon>بطاقة مستودع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="دليل الحسابات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="دليل الحسابات.Designer.cs">
+      <DependentUpon>دليل الحسابات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="اختيار الملفات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="اختيار الملفات.Designer.cs">
+      <DependentUpon>اختيار الملفات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ارصدة الحسابات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ارصدة الحسابات.Designer.cs">
+      <DependentUpon>ارصدة الحسابات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="اظهار ارصدة الحسابات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="اظهار ارصدة الحسابات.Designer.cs">
+      <DependentUpon>اظهار ارصدة الحسابات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="اظهار جرد الفواتير.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="اظهار جرد الفواتير.Designer.cs">
+      <DependentUpon>اظهار جرد الفواتير.cs</DependentUpon>
+    </Compile>
+    <Compile Include="اظهار جرد المستودع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="اظهار جرد المستودع.Designer.cs">
+      <DependentUpon>اظهار جرد المستودع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="اظهار قيود اليومية.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="اظهار قيود اليومية.Designer.cs">
+      <DependentUpon>اظهار قيود اليومية.cs</DependentUpon>
+    </Compile>
+    <Compile Include="اظهار كشف حساب.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="اظهار كشف حساب.Designer.cs">
+      <DependentUpon>اظهار كشف حساب.cs</DependentUpon>
+    </Compile>
+    <Compile Include="اظهار ميزان المراجعة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="اظهار ميزان المراجعة.Designer.cs">
+      <DependentUpon>اظهار ميزان المراجعة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="خروج من البرنامج.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="خروج من البرنامج.Designer.cs">
+      <DependentUpon>خروج من البرنامج.cs</DependentUpon>
+    </Compile>
+    <Compile Include="سند افتتاحي.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="سند افتتاحي.Designer.cs">
+      <DependentUpon>سند افتتاحي.cs</DependentUpon>
+    </Compile>
+    <Compile Include="انشاء الملفات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="انشاء الملفات.Designer.cs">
+      <DependentUpon>انشاء الملفات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بضاعة أول المدة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بضاعة أول المدة.Designer.cs">
+      <DependentUpon>بضاعة أول المدة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بطاقة حساب.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بطاقة حساب.Designer.cs">
+      <DependentUpon>بطاقة حساب.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بطاقة مادة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بطاقة مادة.Designer.cs">
+      <DependentUpon>بطاقة مادة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بطاقة مجموعة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بطاقة مجموعة.Designer.cs">
+      <DependentUpon>بطاقة مجموعة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تسجيل الدخول.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تسجيل الدخول.Designer.cs">
+      <DependentUpon>تسجيل الدخول.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تغيير اسم الملف.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تغيير اسم الملف.Designer.cs">
+      <DependentUpon>تغيير اسم الملف.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ثوابت الايصالات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ثوابت الايصالات.Designer.cs">
+      <DependentUpon>ثوابت الايصالات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ثوابت البرنامج.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ثوابت البرنامج.Designer.cs">
+      <DependentUpon>ثوابت البرنامج.cs</DependentUpon>
+    </Compile>
+    <Compile Include="جرد الفواتير.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="جرد الفواتير.Designer.cs">
+      <DependentUpon>جرد الفواتير.cs</DependentUpon>
+    </Compile>
+    <Compile Include="جرد المستودع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="جرد المستودع.Designer.cs">
+      <DependentUpon>جرد المستودع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حركة الصندوق.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حركة الصندوق.Designer.cs">
+      <DependentUpon>حركة الصندوق.cs</DependentUpon>
+    </Compile>
+    <Compile Include="دفع نقطة البيع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="دفع نقطة البيع.Designer.cs">
+      <DependentUpon>دفع نقطة البيع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="دليل المواد.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="دليل المواد.Designer.cs">
+      <DependentUpon>دليل المواد.cs</DependentUpon>
+    </Compile>
+    <Compile Include="رسالة توازن السند.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="رسالة توازن السند.Designer.cs">
+      <DependentUpon>رسالة توازن السند.cs</DependentUpon>
+    </Compile>
+    <Compile Include="سند دفع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="سند دفع.Designer.cs">
+      <DependentUpon>سند دفع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="سند قبض.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="سند قبض.Designer.cs">
+      <DependentUpon>سند قبض.cs</DependentUpon>
+    </Compile>
+    <Compile Include="سند قيد.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="سند قيد.Designer.cs">
+      <DependentUpon>سند قيد.cs</DependentUpon>
+    </Compile>
+    <Compile Include="عرض سعر.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="عرض سعر.Designer.cs">
+      <DependentUpon>عرض سعر.cs</DependentUpon>
+    </Compile>
+    <Compile Include="نقل.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="نقل.Designer.cs">
+      <DependentUpon>نقل.cs</DependentUpon>
+    </Compile>
+    <Compile Include="قيود اليومية.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="قيود اليومية.Designer.cs">
+      <DependentUpon>قيود اليومية.cs</DependentUpon>
+    </Compile>
+    <Compile Include="كشف حساب.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="كشف حساب.Designer.cs">
+      <DependentUpon>كشف حساب.cs</DependentUpon>
+    </Compile>
+    <Compile Include="مبيعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="مبيعات.Designer.cs">
+      <DependentUpon>مبيعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="مردود مبيعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="مردود مبيعات.Designer.cs">
+      <DependentUpon>مردود مبيعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="مردود مشتريات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="مردود مشتريات.Designer.cs">
+      <DependentUpon>مردود مشتريات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ميزان المراجعة.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ميزان المراجعة.Designer.cs">
+      <DependentUpon>ميزان المراجعة.cs</DependentUpon>
+    </Compile>
+    <Compile Include="نقطة بيع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="نقطة بيع.Designer.cs">
+      <DependentUpon>نقطة بيع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="واجهة البرنامج.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="واجهة البرنامج.Designer.cs">
+      <DependentUpon>واجهة البرنامج.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AboutBox1.resx">
+      <DependentUpon>AboutBox1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form113.resx">
+      <DependentUpon>Form113.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="إخراج.resx">
+      <DependentUpon>إخراج.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="إدخال.resx">
+      <DependentUpon>إدخال.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="إظهار التشغيل.resx">
+      <DependentUpon>إظهار التشغيل.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="الأرباح والخسائر.resx">
+      <DependentUpon>الأرباح والخسائر.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="التشغيل.resx">
+      <DependentUpon>التشغيل.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="المتاجرة.resx">
+      <DependentUpon>المتاجرة.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="رسالة إدراج سند  قيد.resx">
+      <DependentUpon>رسالة إدراج سند  قيد.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="رسالة عرض المعلومات.resx">
+      <DependentUpon>رسالة عرض المعلومات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="مشتريات.resx">
+      <DependentUpon>مشتريات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حسابات الفاتورة.resx">
+      <DependentUpon>حسابات الفاتورة.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="الميزانية.resx">
+      <DependentUpon>الميزانية.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="إظهار الارباح والخسائر.resx">
+      <DependentUpon>إظهار الارباح والخسائر.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="إظهار المتاجرة.resx">
+      <DependentUpon>إظهار المتاجرة.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="إظهار الميزانية .resx">
+      <DependentUpon>إظهار الميزانية .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="معاينة أجندة2.resx">
+      <DependentUpon>معاينة أجندة2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="معاينة اجندة.resx">
+      <DependentUpon>معاينة اجندة.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="شريط المعالجة.resx">
+      <DependentUpon>شريط المعالجة.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف سند قيد.resx">
+      <DependentUpon>حذف سند قيد.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف سند قبض.resx">
+      <DependentUpon>حذف سند قبض.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف مرد مبيعات.resx">
+      <DependentUpon>حذف مرد مبيعات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل سند قيد.resx">
+      <DependentUpon>تعديل سند قيد.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="رسالة القيد فارغ.resx">
+      <DependentUpon>رسالة القيد فارغ.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بحث مستودع.resx">
+      <DependentUpon>بحث مستودع.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف بطاقة حساب.resx">
+      <DependentUpon>حذف بطاقة حساب.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف قيد افتتاحي.resx">
+      <DependentUpon>حذف قيد افتتاحي.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف مبيعات.resx">
+      <DependentUpon>حذف مبيعات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف مرد مشتريات.resx">
+      <DependentUpon>حذف مرد مشتريات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف أول المدة.resx">
+      <DependentUpon>حذف أول المدة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف بطاقة مستودع.resx">
+      <DependentUpon>حذف بطاقة مستودع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف بطاقة مادة.resx">
+      <DependentUpon>حذف بطاقة مادة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف مشتريات.resx">
+      <DependentUpon>حذف مشتريات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف نقل.resx">
+      <DependentUpon>حذف نقل.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف بطاقة مجموعة.resx">
+      <DependentUpon>حذف بطاقة مجموعة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حذف سند دفع.resx">
+      <DependentUpon>حذف سند دفع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل سند قبض.resx">
+      <DependentUpon>تعديل سند قبض.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل سند دفع.resx">
+      <DependentUpon>تعديل سند دفع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل بطاقة حساب.resx">
+      <DependentUpon>تعديل بطاقة حساب.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل قيد افتتاحي.resx">
+      <DependentUpon>تعديل قيد افتتاحي.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل نقل.resx">
+      <DependentUpon>تعديل نقل.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل مرد مشتريات.resx">
+      <DependentUpon>تعديل مرد مشتريات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل اول المدة.resx">
+      <DependentUpon>تعديل اول المدة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل عرض سعر.resx">
+      <DependentUpon>تعديل عرض سعر.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل مرد مبيعات.resx">
+      <DependentUpon>تعديل مرد مبيعات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل مشتريات.resx">
+      <DependentUpon>تعديل مشتريات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل مبيعات.resx">
+      <DependentUpon>تعديل مبيعات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل إدخال.resx">
+      <DependentUpon>تعديل إدخال.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل إخراج.resx">
+      <DependentUpon>تعديل إخراج.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج سند قيد.resx">
+      <DependentUpon>خروج سند قيد.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج عرض سعر.resx">
+      <DependentUpon>خروج عرض سعر.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج سند قبض.resx">
+      <DependentUpon>خروج سند قبض.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج سند دفع.resx">
+      <DependentUpon>خروج سند دفع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج حركة صندوق.resx">
+      <DependentUpon>خروج حركة صندوق.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج أول المدة.resx">
+      <DependentUpon>خروج أول المدة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج قيد افتتاحي.resx">
+      <DependentUpon>خروج قيد افتتاحي.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج مبيعات.resx">
+      <DependentUpon>خروج مبيعات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج مرد مشتريات.resx">
+      <DependentUpon>خروج مرد مشتريات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج بطاقة مادة.resx">
+      <DependentUpon>خروج بطاقة مادة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج بطاقة مجموعة.resx">
+      <DependentUpon>خروج بطاقة مجموعة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج بطاقة مستودع.resx">
+      <DependentUpon>خروج بطاقة مستودع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج مشتريات.resx">
+      <DependentUpon>خروج مشتريات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج بطاقة حساب.resx">
+      <DependentUpon>خروج بطاقة حساب.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج مرد مبيعات.resx">
+      <DependentUpon>خروج مرد مبيعات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج نقل.resx">
+      <DependentUpon>خروج نقل.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بحث رئيسي.resx">
+      <DependentUpon>بحث رئيسي.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بحث مادة.resx">
+      <DependentUpon>بحث مادة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بحث مجموعة.resx">
+      <DependentUpon>بحث مجموعة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بحث ختامي.resx">
+      <DependentUpon>بحث ختامي.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بحث حساب.resx">
+      <DependentUpon>بحث حساب.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بطاقة مستودع.resx">
+      <DependentUpon>بطاقة مستودع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="دليل الحسابات.resx">
+      <DependentUpon>دليل الحسابات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="اختيار الملفات.resx">
+      <DependentUpon>اختيار الملفات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ارصدة الحسابات.resx">
+      <DependentUpon>ارصدة الحسابات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="اظهار ارصدة الحسابات.resx">
+      <DependentUpon>اظهار ارصدة الحسابات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="اظهار جرد الفواتير.resx">
+      <DependentUpon>اظهار جرد الفواتير.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="اظهار جرد المستودع.resx">
+      <DependentUpon>اظهار جرد المستودع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="اظهار قيود اليومية.resx">
+      <DependentUpon>اظهار قيود اليومية.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="اظهار كشف حساب.resx">
+      <DependentUpon>اظهار كشف حساب.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="اظهار ميزان المراجعة.resx">
+      <DependentUpon>اظهار ميزان المراجعة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="خروج من البرنامج.resx">
+      <DependentUpon>خروج من البرنامج.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="سند افتتاحي.resx">
+      <DependentUpon>سند افتتاحي.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="انشاء الملفات.resx">
+      <DependentUpon>انشاء الملفات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بضاعة أول المدة.resx">
+      <DependentUpon>بضاعة أول المدة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بطاقة حساب.resx">
+      <DependentUpon>بطاقة حساب.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بطاقة مادة.resx">
+      <DependentUpon>بطاقة مادة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بطاقة مجموعة.resx">
+      <DependentUpon>بطاقة مجموعة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تسجيل الدخول.resx">
+      <DependentUpon>تسجيل الدخول.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تغيير اسم الملف.resx">
+      <DependentUpon>تغيير اسم الملف.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ثوابت الايصالات.resx">
+      <DependentUpon>ثوابت الايصالات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ثوابت البرنامج.resx">
+      <DependentUpon>ثوابت البرنامج.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="جرد الفواتير.resx">
+      <DependentUpon>جرد الفواتير.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="جرد المستودع.resx">
+      <DependentUpon>جرد المستودع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حركة الصندوق.resx">
+      <DependentUpon>حركة الصندوق.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="دفع نقطة البيع.resx">
+      <DependentUpon>دفع نقطة البيع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="دليل المستودعات.resx">
+      <DependentUpon>دليل المستودعات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="دليل المواد.resx">
+      <DependentUpon>دليل المواد.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="رسالة توازن السند.resx">
+      <DependentUpon>رسالة توازن السند.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="سند دفع.resx">
+      <DependentUpon>سند دفع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="سند قبض.resx">
+      <DependentUpon>سند قبض.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="سند قيد.ar-SY.resx">
+      <DependentUpon>سند قيد.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="سند قيد.resx">
+      <DependentUpon>سند قيد.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="عرض سعر.resx">
+      <DependentUpon>عرض سعر.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="نقل.resx">
+      <DependentUpon>نقل.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="قيود اليومية.resx">
+      <DependentUpon>قيود اليومية.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="كشف حساب.resx">
+      <DependentUpon>كشف حساب.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="مبيعات.resx">
+      <DependentUpon>مبيعات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="مردود مبيعات.resx">
+      <DependentUpon>مردود مبيعات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="مردود مشتريات.resx">
+      <DependentUpon>مردود مشتريات.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ميزان المراجعة.resx">
+      <DependentUpon>ميزان المراجعة.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="نقطة بيع.resx">
+      <DependentUpon>نقطة بيع.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="واجهة البرنامج.ar-SY.resx">
+      <DependentUpon>واجهة البرنامج.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="واجهة البرنامج.resx">
+      <DependentUpon>واجهة البرنامج.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="dataDataSet.xsc">
+      <DependentUpon>dataDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="dataDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dataDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="dataDataSet.xss">
+      <DependentUpon>dataDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SQL.Server.Compact.3.5">
+      <Visible>False</Visible>
+      <ProductName>SQL Server Compact 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Sql.Server.Express.9.2">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2005 Express Edition SP2 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="abiword-2.ico" />
+    <Content Include="ficn.ico" />
+    <Content Include="icon.ico" />
+    <None Include="Resources\building-edit.png" />
+    <None Include="Resources\edit-copy-3.png" />
+    <None Include="Resources\5012.ico" />
+    <None Include="Resources\701234.ico" />
+    <None Include="Resources\draw-freehand.png" />
+    <None Include="Resources\layer-delete.png" />
+    <None Include="Resources\media-floppy-3.5-31.png" />
+    <None Include="Resources\media-floppy-3.5-3.png" />
+    <None Include="Resources\users.ico" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Resources\kgpg-3.png" />
+    <None Include="Resources\10.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="CTVLib">
+      <Guid>{CD6C7865-5864-11D0-ABF0-0020AF6B0B7A}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="Microsoft.Vbe.Interop.Forms">
+      <Guid>{0D452EE1-E08F-101A-852E-02608C4D0BB4}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="MSAATEXTLib">
+      <Guid>{150E2D7A-DAC1-4582-947D-2A8FD78B82CD}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="Shell32">
+      <Guid>{50A7E9B0-70EF-11D1-B75A-00A0C90564FE}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

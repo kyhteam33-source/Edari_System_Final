@@ -1,0 +1,1053 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="axTextBox2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="axTextBox2.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="axTextBox2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="axTextBox2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="axTextBox2.OcxState" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj0yLjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACFTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5BeEhvc3QrU3RhdGUBAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAXQAAAAIB
+        AAAAAQAAAAAAAAAAAAAAAEgAAAAAAigAAwFAgAAAAAAbSIAsEAAAgAoAAIBQRwAAGgAAAGF4VGV4dEJv
+        eDJpcAACGAA1AAAABgAAgLQAAAAAAgAAVGFob21hAAAL
+</value>
+  </data>
+  <data name="axTextBox2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="axTextBox1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="axTextBox1.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="axTextBox1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="axTextBox1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="axTextBox1.OcxState" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj0yLjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACFTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5BeEhvc3QrU3RhdGUBAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAXQAAAAIB
+        AAAAAQAAAAAAAAAAAAAAAEgAAAAAAigAAwFAgAAAAAAbSIAsEAAAgAoAAIA2RwAAGgAAAGF4VGV4dEJv
+        eDFtAAACGAA1AAAABgAAgLQAAAAAAgAAVGFob21hAAAL
+</value>
+  </data>
+  <data name="axTextBox1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button15.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button15.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button15.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button15.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button15.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button14.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button14.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button14.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button14.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="button14.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAAnBJREFUOE+Nk1FIk1EUxzfnsrXlXENzMHExoqQUhEIWQjDoW2mKURAusSgj0AdHslwJ
+        YT3FmKT0ooNsMbfhNrEkiaaRk9ZwjZH4YIsSIugh0Aa9hfDvnrvta6OIPjh897vf+f/OOfecKwUgKXyk
+        p6UC+7YwO8asLvdvnb3fMHuBZ4gUCQjAIa0SAzOX/rp2+2qoA+OpYfjTToyvOWCLdMA0aoTqknybfMhX
+        1BWIve2TJrz6EsTqZhQzn8Yw+q4XdxLncXvlLPqXzWh5YkD1kAIM4M1D8tFdbQ+bkPwWwfxnN2zMuSty
+        GJcXG7H8NYx7qSswz+6FKaxFY1ADjUNOEFe2/FaJoLmoWZrbcGP6oxOdzw+ifU7PzfN+mPlkn5uJC2gI
+        VuBAYDdqPArIrFKCsPNqlYxYfScwszGG7oUGUdzGAGfmjVj//vY3JNmDmikFqh7vQJmjhAAjBIg7Xlox
+        FO/gKd+InYKdWf9rAdeiZvTF2rC6tSJCJj7cR/mjUiicHBAnQMa2ZEF3pB4/fm6Jjv9a9MStUE7ICJDh
+        gJNhHU89nUn+F0BYaC4CxJvcWlie6nB8tgpHQ3tQP63Gfr+K12sIVCCxGRPB56ItUE3KikoYqR1Wonmm
+        EkdCGhyaLoeRifVMXBtQ/1VMAPkg7wI/RKGsS4YGvxp1rEX7fErovDuh9chhT/WJke+u3eKRyaj+kk5J
+        to25SXRVDMpR69uFam8ZNExMjpVTSjxIuzCQ6hXFPPoAj54dpMJRVthlULtLi5zzUfORc+LiUS68TJQa
+        1Ud9plTJaE17ubT/vEz5m5UDCfxwaEioz1mjNe0Jhb60/gXqjBwZGFGYVwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="button14.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button13.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button13.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button13.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button13.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button13.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button12.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button12.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button12.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button12.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button12.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button11.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button11.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button11.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button11.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button11.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button10.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button10.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button10.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button10.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button10.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAAlxJREFUOE99U99LU1Ecv9d1G2uLeRuNJckMwxJyEDXGwocS3KpZTApsQ7SHevGlkYQj
+        IfR1bDIfBB20jP2IbY50GNYtcQZ1aYgVFWKkGEEPgbU/YPDpnLvtcueiA1/u957z/Xy+38/3fA8LgFEu
+        tod1kH8nsXPE2itnG+T7ltgLLEKoAVACicTFtBALHr1rKN3OuDG9PobkZgDTn/zwCW7Yw63Q3eRKNIbG
+        yjgFOHY1asfKjzQ+7q4iuzWJ8IchjBf68ODdNdx53YXL8y0wjWpACGJVkmr24JWHNqz9EvDsewQ+Etwv
+        nEJma0Iy10ITuueb0Jk14nSaB+/nwPYwK2X5LsbBD/L53HYEqW8BeJZOom+pDV+La+S8vC48NcI2Z4Al
+        3YgTTw6ieVYDlYelcki/XEzIm+hGdnsSAy8tdeCpL/dhzRxCR0qP40kdmuMaGB/vh9rfQKWEKIHoX/Zi
+        VHTXgbM7MxjMn8eN5U70vrLjkmBF1/MzMCV00AQkApESFH15JwaEjpqy5fr/4QyvD0E7o6IERYngeq4N
+        vYtmrP6c+x9OPrslemsIRFvEAOfCEVzMmfH5T0EODG+ME71q6B/tgy6qqjGlhJB5TEuu6DDOZnhYsya8
+        /y3KJFObE3VgSsaNsHITHep+VcmS1KOdXNGxhBatKR6F3Tcyyd7sVH+DhylfY2USg40jHMyJAzDF1OBn
+        ORjjOsR3oqAN20vADUvZgxJWOcqaeyroI/V6qwQ0cwVcO8rKx0RLo/pokyiAGvXpXqXs+sdUfVkVIoc0
+        YXRI6D2Xjfp0z6GMpf5fH1obDr8HtCwAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="button10.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="vScrollBar2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="vScrollBar2.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="vScrollBar2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="vScrollBar2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="vScrollBar2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dataGridView2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dataGridView2.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="dataGridView2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dataGridView2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dataGridView2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label10.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label10.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="label10.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="label10.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label10.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox8.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox8.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="richTextBox8.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="richTextBox8.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="richTextBox8.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox8.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button9.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button9.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button9.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button9.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button9.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAAbFJREFUOE9jYCACtMnLJKy0t30/n43h/XQuRgMitCCUdHEyBTzSE/7///LJ/1fz0/4v
+        52B4X8VMpCFzeBgNXunwv39lJvZfg5/z/8GDB/+frij7X8fIuJ+gK5A1y7Ax/wdq+O8kxPP/2bEj//vl
+        ZdfjNQCbZlNOlv9NXMz/iwT4z+ezMAvgNACf5nRWFiI0q7CD/QxzNsxmgpqBzjJ4oMyBobkZ6OwMVpb3
+        eJ0Nkrwjy3Ie2WYZTrb/FVwsMM34477ZmXH+jTTG/65cjODQJkkzKDQXZzC8f7uG4b8AD0RzJdDmNKCz
+        s4HeIhjfBgKMAevrGf7fmsPwf3Icw/8qDSacmuXkfBz4TMoLeKyaGgSNChJAfAZRXt71Tlay/xuDGf5X
+        OjG8z7FgXI9sM1CRAI9uWQOrVf97Vodp/9kdJu5nd5m6n919+n0ul/7/DEKC8u85hW3fy3BJBKA7V1Al
+        xYDFsPM+i2nffUHNzASs3gHaoMAul7efWa78P6dc9nyQs4DYgEc5u4FZp+0/p3YFSAx3yoOZKiIX6cAh
+        l7ueVa7kP4dC/n82lYr7/MppGK5CdwUAr526qIFVH3UAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="button9.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button8.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button8.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button8.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button8.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button8.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAr1JREFUOE+Nk38s
+        1GEcx5+77x3ucJKR6weZaFPEcsVajT+yU9MVmiGySzU/xopizAibqcbUlFtXyyhzY1pTaxxxixaGrVmj
+        TsrKqmFdl9P9evfcbUyx9Gzvf57P83l93ns/z8M61LzV+EtrXNTM68ZMRnPseJ5mmvzP6mYF0GPBZEsJ
+        3yhqdUP51BlEKvzmPEv4QgDkn3pOrqCLdFJ5EruTTK5tDgNxZyjqv1bi6KPd2sBbLj176jZc2Nfg/Ces
+        yVaAXqKiUtPmbZYh1kl2cYzMJpcNSX8IKjTJqPqWhuuTmSh6HWdI6Av8FNYhzLI6Uti+wwBtUZKkJYfL
+        VvmJnJHQDk9IRv2RMRkBuaYQg+anGMdLZE9IzMX17tV6ucMPKLiP0UHYqwCcKHbFDpkrQpVeCFN54/hw
+        EPLVCWhfuIeyDxkobfMx6+r3Vv+dzbID1mES7lzIh0+TG/xbhBC1e0AyKIK4Jxg5Ne4wqC4BI/lmdEbm
+        rYQsA0g4seOmMosba+yxuc4JvopN2C53xbnLTtA3RgDqFmB+DMbeZM2aAGuiUWSGW8TAsZoHh1I+EqU8
+        GK7tBBRHAFUuBQxDP1Rs0j4Uea3KwAo4QKQkhhhJOhvRMQwW81yAam9AFgQ8SwQmG6AfqcTc3YCzawIs
+        m6ekvKxoMTHpUjlAoRNQ6g7c9APuhwBP4mGkWXyp3dW8NqCVX45Wwc/P5+3vjMUSAzIZ4KINUCAAyiio
+        irp5IMbMjYD3qwFtHG+8oNfbaq+1FDuPkNihE2R6KoEYZqUs6NMoLJtLnYRDN1qL6Sq/tuWXSJ8lB12s
+        frRz30Lm7LsyZeUxlltPDJMxEM9RTqRwv+uLaC400IX+EkyVe1wltFlA1WjVOp+oL4nHfyO1+bhYSCHy
+        g9Dc3m+yAGKpxOs1L9VfneY5DKfYdavTHWdnC4S637ehaJxQuG8NAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="button8.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button7.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button7.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button7.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button7.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button7.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAAS5JREFUOE+l091NwzAUhmHsCbxAHEbwKB2ho7BBR8gIHaEj+AYJqADxI6gAgRFUFerN
+        4T0RsZImjYRS6VNrJ+fxsdMYETmZ9FFgSurin9KkHdmWJvynm7r7FiDfIF8jyL40jizJmS7UBk7pIALI
+        J0gaQCgKJP7FdQAd0L4DiADyAfJemnmzHfCZbpPilXbRzOcOmgnadwAVgLyRVxDGC+0MpDo8nx7Q3ABQ
+        KaBRTNGhwz0KPHoTNt7IC8Uaxnk7bWgQuPV2fu9tokg2rPzMt/5mrof0gKvCLq69FZBc8OTN7MGbBKDz
+        HSQD54V1ZHVRWAERkM6NAOGOrhTmWj6PNhABhCSQwf0ChBtvo3bIIjVyCCSA0b8ygFuDaJcsVB19CmPv
+        A4C7LOxSt5uBKW/jLwsHRPcLoyUqAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="button7.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button6.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button6.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button6.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button6.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button6.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAAwxJREFUOE9lk99PU2cYx0/rjfwDXM14YyDRuF3sxmiiN5pFl11sdposMRgzbYHijFk2
+        cSnnnNbIAgQqppQ2SGkqEEADGMUEaAoNcSltWjoggKmJ9EIzDYgzcaQ0fnzOAdTFkzznPSd5v5/v831/
+        WHR3VJHHCco3CuxWrJY9CkqJdYdVse6wKMVC8YDFYkkYkzYfq1nvijEZLYpiADQ9+nerL0F0Ypn0/CpL
+        L4pkXkD0yTs89ZPzuh415+numKLWqVKalG7WNqDE759+u1aAp2sw8w/E8zCSg8CD52j6eMUmYOJ/4k8B
+        iqqNt2Ryb5gV5ykRP3wM/fPQOQN6ffye+89Hn7lvAWJma5oWPXR3NE/iGYyK8x0Rh0TcmgRP2yxqXcNn
+        7iZgM5Mq6xBTgt0LxJ7C0CKEs9CWgoZH4O5aQlUbO1WXptW5tIrt/FsAYzE0xWF3KN5A9s19ce8R92AG
+        1KHnnFEHOXLsHLYfKhgbG8ff1o5ApqRKPgJc2iG73YGuN/OHfxzbz9c5ePg0B74+hu37s7hqPYQ6I/R2
+        95FKpejvGzAg/wlgn7EVkQsXHMxkZl7n889e/XTqPM6q38QpyEDfXcLhHhobbtDUeJOOYIhkMkk6nWZ4
+        +B4ORxWK8VpZWWVjo0ihsMHa2r/cjvRytVbnZmuAgf5B5uZmyeVyLCwsMDkZZ3BwmKamFiorqzcBgfYg
+        y8t5ARRYX183gQbo5csV8vk8fyUSjIw8JBLpxutt5crvV/H7Ax8BCZngbbkhMbKsrr5icfEx8fiU6dTZ
+        0UWbr11iNHPi+Lfs+mIXcobN/w8dxKWtdDojOVvwuK9zzVMv26Zjs53iy/1fUVpaaorKyspwOp0SY0Li
+        +eRs6HPGIu6z2ysZHR2TrPOEQmG6uiL4fH5TVF5eviWaJJvNkkqmpLMhcztFu7F9KfYakN6ePm51hGhu
+        8uLWr1FV5SQ5Pc3S0iKR8G10zS2wi2brIv7uk4Nk3qydxoLKOCXlPXnyx4O1V1xn5Xv98qVfqa6ueVtT
+        88uQiI9KfbiN7wHnHmwIvHciJAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="button6.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button5.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button5.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button5.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button5.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button5.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAAY9JREFUOE+Vkk1LAlEUhvNH1Lb/UP2AoE2rNu2jTfShkQl9bcIKJDNKbdFmtCQ/IAhS
+        RowwKEmDgibIGBSSShJSQhHRmGDe7h1xJnWGcoaHO+fMvc85B64OQFfj2XWElEDOKh/zxhFdU5rupoIG
+        O/YgYhm0se8/R+TyCfQ/2a28tHirIPEKtEIFparQLlET3GWBVhoCKrnnMkonagIuB6ixamPwG2kcNUHy
+        AwiEeaxZWUwZGGml8Z4nDOdhCI6DIOzu03oXaoLjCI/FFR8CJ7dIZctw+W9gXPLB6Y4iePUooynY2CIV
+        yeH3ooBU/gtJUsbpSYDmnz8hoymgbadJ5XS+Bi5bRYEIWK4gjfNWFGU0BRYbK7XNZWuIv1RRIQIrEwfN
+        58qijKbA7b2uz0zaDj3kYXXFYVjwIhzlUaiIMqoC+PtxsjyIswsem9sspmcZaaVxqSY20S7wDCBp6sb6
+        5BgqgvgnzYKjPvCmHphn9BC+xX8hCyLmIcTmemHRT0iXo2MBvU3jo8PSraKCTqBnfgA5LQGll4z9HQAA
+        AABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="button5.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button4.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button4.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button4.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button4.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button4.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAAdFJREFUOE+lk00oRFEUx33trISNHTYsjZ2ipCxMVpRY2M7EYuSjpBQpYqGQr5rFTGJK
+        lMUMNakxRTLPRlKIacw0lMmoUbxGvb97zpv78kbDwqt/53bP+f/uuR8vH0Devz4CkByOTWRrcjIgUno+
+        l4wEmYNhGNoNRuHynOAviAlw8gBIBe/SWFrdh6Zpv0IYsDNc0E4dnMcBJQaOpIVlLxZXfHC6AzkhbBbi
+        /V8+wST/WRT+UAQen4Li/iJQXfZZEIDbJMBtAqz7FyCcBKKvQDylzxGA5HEUmiA6IDXFgKc3DZGkhkdh
+        en4Dku8aUqrG82QeDjdz/N6FDkiMMcA7UcJtytWyo+2qAd0hi7EdqmXAZ2wAowMz2J8uJzoXjMdbDY2I
+        le3C3KNYYD2qRaO30oDogFs75gdbcO23ifOImQDUNpm7M+YmXyXqtitQ4yrjOgakL3uxMVSCwz0nNlxb
+        BkCae0Tb1kAtmnxVsJDZrZvpBhmghrp475+xdaQvenOeAa/sLjddKQMi2/U4XqxG+mYW6mknPoTU045M
+        pHEnm6Q5rvQZb4IBx3OliBx0QVX68RGwCrUZes+M5Y2cr1WzmdrnP1m+xMykTP6I8iXKOvkWvgBm53wv
+        AWNmJAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="button4.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button3.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button3.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAArFJREFUOE91U11IU1EcL+gleurFoBIsKRDqpRQi6sGK9RhEEJIfI1MC7UnLqcyP3eHU
+        tnunQ53j7uN6/cCl5MLZcht3SjjKmIWKEAZSkE9TsUGhl36dc7bZ7OPCj/M/95zf7/w/DwI4kPmVlmo1
+        ZH+T4DJBXupshaxzBK8GBjzT+whUgKKkpCyHwEygCoIAl1uC7J2Ae9QHW58LRu4p6FnqTk6al0mW7X12
+        vJxWMDQ1g8jiGlY+LmN1KYL51TVIPj967V4YjTYqJNMHmfep181OUcRkIIwKpw5Hqg79Bb2/Bf7lJZjM
+        Itra7FTEzASIoaGuzUXncc/2iBHzRrLY+mBQC2fUjYlFH6zBITTzPIYiCowmVzocDRWwyNIgTIPOJNmb
+        JI/HxrBJnvhC8GJhAdknj6OoxoQPP1TozT3gDH1UxEIFoooSSZLlLJwfOYZiVxG+EuJ8IgGH38/InDQK
+        2zIwtga4Qwo4zkMFolRgazYaYwIXn51AgTeb2e9UFU2kGpR8Kvc0W283D2O76CpC9ZXQJQW2DqQTdrT2
+        MAqDubgxdWZfAsurq2CUXKgwibjbGUFc6kHYYcXjxv6kQEH5hVUqogmfxa3X51ASy0dxNJ+J6GdseENi
+        nowDhlkVlaObUEhSZF8A+lZxLwTL/Y4yRqhYugTd5+vMrov0Irz9E+6V72gObKA1vAHn+wTiuyqqGtph
+        yEgiK6NW0O65fsfTAP7tNhrDCTwc/4YnxIXg+i5UkljRO4aauu7fZUw3kuhwolBXiCv6a1iM7yDwSWXx
+        0qTF1oEdctEz/hzVtSbSSKyEyUbKmAO53+5AP+nIFqELw8EQlBEJs1YO3tAM6ju6odPzhPyPVv5zmHhe
+        gLWrG4YOM5raBXBtPAytnf8fpvRkpYRoTiy0SWiZUqA2/afJvEvtX2z3WLeR3h3bAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="button3.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button2.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button2.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAAqpJREFUOE9tk+1LU3EUx++2u82E9SSEZlCBVLNMp85qOWgI1woF/wDfKAoFYU8ve5Fg
+        75xFvevhRTptRaApNqfSw3R6QxOEgqwIAssmYbmROr13+3bO3QOT+sHZfvvtdz73+z3nXB0AIXPd1+kk
+        +l1N4aCwJv/7QN+TFMPNwMimBAZw3BOEfRTux5YsdcZlQ+jaOazfbUO0/QoW6l2YsuagJ0un8h2+m8rL
+        TPbI9gJsDHQCUy8Q77mJWFsT1Kt1iLWcRazhBFZcORjN1YMAnhQkBXDL5QWA7Ees7wHUegcURzYUu0GL
+        9TIdIsVG/LSbsHjMCF+ugSFuzT5tJK/FrG547yDe1Q6ldj/Uy7VQnFuhlAhYswkIV5gQbqnBfOV2fC4V
+        8b7MhE6zZkdiQMf0SSvw6BYUaS/UizUEBuJ+L1bLzFgqFLDaxQ8DflxvxOwhAW/LzejPF1lFBwPkhYZq
+        xC6chkJSlcodiA9SHWhFfd1YIWW8IkEf3rl2402xiGCpGSNWIwNkBixHG51Qz+xJ+CXJEZsRa8+7tUQt
+        eXIYsxUWTB4RMEbJWpA6zk0AqnZBdWxB1C5i2aZD6LCAPz2304DfI08xUWzC6yL9fwHy90I9JRvwq1SP
+        kD0bkaTn8NgglvxPNNDikBdBRw4C1A1WMJphoWM8X0+VFvGNCrZ4qU5LCAeHMEWyx4tEhAa6tLNPN87j
+        5QEB4yT/WUYRJQ+1ZL7ciC82A+acO/G1tQnTp3IRIM8sO3h8Gz62NkOuytcUMKAzMZVSepAGaTjmqN8z
+        NqryQQGBo4a030CJiFd8xh2wm9Gbp7UwMUj8kXwPPP0EmSA6Vzhd7WTV+al83punTeHmUc6AuB+SnT7y
+        x0VKQbjn7Dkp+9+XiQGpYF88YTwk3OJk8J7PpMy7vP8LASIikAltF60AAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="button2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox7.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox7.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="richTextBox7.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="richTextBox7.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="richTextBox7.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label3.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="label3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="label3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label3.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox6.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox6.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="richTextBox6.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="richTextBox6.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="richTextBox6.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox5.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox5.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="richTextBox5.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="richTextBox5.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="richTextBox5.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label2.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="label2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="label2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox4.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox4.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="richTextBox4.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="richTextBox4.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="richTextBox4.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox3.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="richTextBox3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="richTextBox3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="richTextBox3.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox3.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox2.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="richTextBox2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="richTextBox2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="richTextBox2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="comboBox2.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="comboBox2.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="comboBox2.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="comboBox2.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="comboBox2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label9.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label9.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="label9.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="label9.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label9.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label8.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label8.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="label8.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="label8.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label8.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label7.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label7.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="label7.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="label7.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label7.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label6.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label6.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="label6.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="label6.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label6.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label4.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label4.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="label4.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="label4.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label4.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="label1.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="label1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="label1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="contextMenuStrip1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="contextMenuStrip1.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="contextMenuStrip1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="contextMenuStrip1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="contextMenuStrip1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dataGridView1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dataGridView1.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="dataGridView1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="dataGridView1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="dataGridView1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox1.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="richTextBox1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="richTextBox1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="vScrollBar1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="vScrollBar1.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="vScrollBar1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="vScrollBar1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="vScrollBar1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button1.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="button1.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="button1.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="button1.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAA
+        CxMBAJqcGAAAAf1JREFUOE91k89L22AYx9N/YCfZRQ9DGLiDg8EQDyKyIUNU9oOJLSobOMfmYV531Yuy
+        naboLiLKHEFR9NB6UEdNoYo24IaUtaUNtlKLK/1BM5JiJV/zPppgkhr48ibP9/t+eHifNy4AnP3xeDyO
+        Is/zrpu5g8k7XNOnEscxwFgn160LTG63G7tiFIpaxn9FJa36AlQ3Miwf+nKX9hoAaKlhEgsurwtYuqHF
+        lR2qF8Vu5PaeEUicqLsdwMLVlN1rx5nQdg2otQGSH1GR3qOSGCSVowNQwr0oHb5Afr8D/wJPkPG3IL3V
+        TIC/X2usgIo0hHL8LdRIP0ZGflbV6KjfBHwe/mAFlGNvoET6IB/10GZBgkWrQgrzfBAMwjp42Tfjshyi
+        EvZA/vMaxcPnBAgmYZEQP8fU9w1omkYQttkCkH+/QkHsQl4/ZQYQ00DoBLQa+jbtxeSMD7MLfhNijrEQ
+        6tRHpJ9yoI0ARxnA/W7OovEpP8anf4H3hShj6SAbfIqM0Ir0djOZsSxMJXKAlAdSBSBduqo7AGxEJ5tN
+        SPoekZmRNUcHRkfMcwBSm49x7H2IxNoDMguKhtMicKaHc/p7UQXkcw1qRSPPAZC8jYivNSC6XE+mooft
+        Z2B8M88BiK3cR4S/h/CPOjIv9HGxkbG1muwA829kl+S2m2ivsylcAjhnrQyDQ4KYAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="button1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="comboBox3.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="comboBox3.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="comboBox3.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="comboBox3.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="comboBox3.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="$this.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAQAEBAQAAAAAAAoAQAARgAAABAQAAAAAAAAaAUAAG4BAAAgIBAAAAAAAOgCAADWBgAAICAAAAAA
+        AACoCAAAvgkAACgAAAAQAAAAIAAAAAEABAAAAAAAwAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAACAAACA
+        AAAAgIAAgAAAAIAAgACAgAAAwMDAAICAgAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAGZgABEW
+        ZgAAZmCFtxZmAABmZoW3ZmYAAGZmhbdmZgAZkRmFt2ZmAJBmZpm3ZmYAAWZmhZmGZgAAZmaFt5FmAABm
+        ZoW3ZhgAAGZmhbdmYYAAZmaFt2ZmkABmYBW3BmYJAGZmAREGZpkAZmZmBmZmAABmZmZmZmYAAAAAAAAA
+        AADAA///wAP//8AD///AA///AAP//0AD//+AA///wAP//8AD///AAf//wAH//8AC///AAP//wAP//8AD
+        ////////KAAAABAAAAAgAAAAAQAIAAAAAABAAQAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAIAAAIAAAACA
+        gACAAAAAgACAAICAAADAwMAAwNzAAPDKpgDU8P8AseL/AI7U/wBrxv8ASLj/ACWq/wAAqv8AAJLcAAB6
+        uQAAYpYAAEpzAAAyUADU4/8Ascf/AI6r/wBrj/8ASHP/ACVX/wAAVf8AAEncAAA9uQAAMZYAACVzAAAZ
+        UADU1P8AsbH/AI6O/wBra/8ASEj/ACUl/wAAAP8AAADcAAAAuQAAAJYAAABzAAAAUADj1P8Ax7H/AKuO
+        /wCPa/8Ac0j/AFcl/wBVAP8ASQDcAD0AuQAxAJYAJQBzABkAUADw1P8A4rH/ANSO/wDGa/8AuEj/AKol
+        /wCqAP8AkgDcAHoAuQBiAJYASgBzADIAUAD/1P8A/7H/AP+O/wD/a/8A/0j/AP8l/wD/AP8A3ADcALkA
+        uQCWAJYAcwBzAFAAUAD/1PAA/7HiAP+O1AD/a8YA/0i4AP8lqgD/AKoA3ACSALkAegCWAGIAcwBKAFAA
+        MgD/1OMA/7HHAP+OqwD/a48A/0hzAP8lVwD/AFUA3ABJALkAPQCWADEAcwAlAFAAGQD/1NQA/7GxAP+O
+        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
+</value>
+  </data>
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox9.Error" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox9.HelpNavigator" type="System.Windows.Forms.HelpNavigator, System.Windows.Forms">
+    <value>AssociateIndex</value>
+  </data>
+  <data name="richTextBox9.IconAlignment" type="System.Windows.Forms.ErrorIconAlignment, System.Windows.Forms">
+    <value>MiddleRight</value>
+  </data>
+  <data name="richTextBox9.IconPadding" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="richTextBox9.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="richTextBox9.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+</root>
